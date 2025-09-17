@@ -1,0 +1,27 @@
+{
+    "full_name": "Samuel Jaja",
+    "name": "SJ",
+    "current_role": "AI Associate at GWPower",
+    "location": "United Kingdom",
+    "email": "samueljaja@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/samuel-jaja/",
+    "specialties": [
+      "AI Software Engineer",
+      "Cloud Technologies",
+      "Data Science",
+      "Machine Learning"
+    ],
+    "years_experience": 5,
+    "education": [
+      {
+        "degree": "MSc in AI & Data Science",
+        "institution": "University of Hull - DAIM Centre of Excellence",
+        "year": "2025"
+      },
+      {
+        "degree": "BEng in Chemical Engineering",
+        "institution": "University of Port Harcourt",
+        "year": "2021"
+      }
+    ]
+  }
